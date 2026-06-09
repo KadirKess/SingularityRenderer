@@ -1,0 +1,10 @@
+.DS_Store
+.vscode/
+compile_commands.json
+build/
+.cache/
+assets/skybox/*.exr
+output/
+presentation/
+DEMO.md
+code-review.md
